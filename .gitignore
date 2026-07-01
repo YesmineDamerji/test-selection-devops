@@ -1,0 +1,18 @@
+# Secrets
+.env
+apps/.env
+
+# Logs
+*.log
+
+# Backups
+backup/
+*.tar.gz
+*.sql
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
